@@ -1,0 +1,24 @@
+{
+  "versao": "0.0.0-exemplo-fase1",
+  "uf": "MT",
+  "apenas_exemplo": true,
+  "aviso": "Dados ilustrativos para testes locais da Fase 1. Valide datas, faixas etárias e obrigatoriedade vigentes nas normativas oficiais do INDEA-MT antes do piloto.",
+  "campanhas": [
+    {
+      "codigo_oficial": "EXEMPLO-VAC-01",
+      "nome": "Campanha de Vacinação (Exemplo)",
+      "tipo": "vacinacao",
+      "data_inicio": "2027-05-01",
+      "data_fim": "2027-05-31",
+      "antecedencia_padrao_dias": 15
+    },
+    {
+      "codigo_oficial": "EXEMPLO-DEC-01",
+      "nome": "Declaração Sanitária (Exemplo)",
+      "tipo": "declaracao",
+      "data_inicio": "2027-11-01",
+      "data_fim": "2027-11-30",
+      "antecedencia_padrao_dias": 10
+    }
+  ]
+}
